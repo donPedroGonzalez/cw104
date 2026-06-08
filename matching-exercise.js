@@ -69,7 +69,7 @@ function onPageLoad() {
     // Set up exercise title and instructions
     document.getElementById("premiere-consigne").innerText = "Associe les synonymes";
     document.getElementById("deuxieme-consigne").innerText = "Associez les éléments de chaque colonne";
-    document.getElementById("footer-cat-info").innerText = "Acheter un ticket de métro";
+    document.getElementById("footer-cat-info").innerText = "Ticket de métro";
     
     // Add custom styles for matching exercise
     addMatchingStyles();
